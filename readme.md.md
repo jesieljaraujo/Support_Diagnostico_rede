@@ -1,3 +1,5 @@
+Autor: Jesiel
+
 🌐 NetDiag.ps1: Ferramenta de Diagnóstico de Rede Local
 + Uma ferramenta de linha de comando (CLI) em PowerShell projetada para MSP (Managed Service Providers) e equipes de suporte de TI, que automatiza a coleta de dados de rede e a execução de testes de conectividade comuns em sistemas Windows.
 
